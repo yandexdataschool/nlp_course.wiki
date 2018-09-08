@@ -2,7 +2,7 @@
 
 # Homeworks
 Homework submission happens through Anytask — a platform for submitting assignments. Below are the invite codes onto it.
-* **HSE** Anytask course is http://anytask.org/course/ __TODO__ , invite is `reHroOk`
+* **HSE** Anytask course is http://anytask.org/course/ __TODO__ , the invite code is __TODO__
 
 
 # Grading
