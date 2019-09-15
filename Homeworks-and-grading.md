@@ -2,9 +2,9 @@
 
 # Homeworks
 Homework submission happens through Anytask — a platform for submitting assignments. Below are the invite codes onto it.
-* **YSDA** Anytask course page is https://anytask.org/course/384
-  - invite code for on-campus students is `cHHHMg6` ("Очники")
-  - invite code for online YSDA students is `veu08Oq` ("Заочники")
+* **YSDA** Anytask course page is https://anytask.org/course/564
+  - invite code for on-campus students is `Wt5cegV` ("Очники")
+  - invite code for online YSDA students is `C8rVmyR` ("Заочники")
 
 
 # Grading
@@ -13,7 +13,7 @@ The final grade is based on a total of points that you get for submitting assign
 
 If you didn't solve certain tasks in the assignment, you will be given partial credit in proportion to the work you've done. If, however, you do something extraordinary and cool, you will get _bonus points_ on top of assignment main grade.
 
-__All assignments have descriptions in ./week*/README.md files, e.g. [this](https://github.com/yandexdataschool/nlp_course/blob/master/week0/README.md)__
+__All assignments have descriptions in ./week*/README.md files, e.g. [this](https://github.com/yandexdataschool/nlp_course/blob/master/week01_embeddings/README.md)__
 
 Almost all assignments will have a jupyter notebook handout and a “implement X here" style problems.
 
