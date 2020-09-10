@@ -2,9 +2,9 @@
 
 # Homeworks
 Homework submission happens through Anytask — a platform for submitting assignments. Below are the invite codes onto it.
-* **YSDA** Anytask course page is https://anytask.org/course/564
-  - invite code for on-campus students is `Wt5cegV` ("Очники")
-  - invite code for online YSDA students is `C8rVmyR` ("Заочники")
+* **YSDA** Anytask course page will be announced soon
+  - invite code for on-campus students is `(TBA)` ("Очники")
+  - invite code for online YSDA students is `(TBA)` ("Заочники")
 
 
 # Grading
