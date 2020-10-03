@@ -1,11 +1,7 @@
 **This section is stricly for on-campus YSDA students**
 
 # Homeworks
-Homework submission happens through Anytask — a platform for submitting assignments. Below are the invite codes onto it.
-* **YSDA** Anytask course page will be announced soon
-  - invite code for on-campus students is `(TBA)` ("Очники")
-  - invite code for online YSDA students is `(TBA)` ("Заочники")
-
+Homework submission happens through the yandexdataschool LMS. All YSDA students are given access to this course automatically (if not, contact us ASAP). You can see the assignment deadlines & rules in each assignment's info page.
 
 # Grading
 
